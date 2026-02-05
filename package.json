@@ -14,7 +14,8 @@
   },
   "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "68mall.merge": "gulp 68mall.merge",
+    "68shop.merge": "gulp 68shop.merge"
   },
   "author": "",
   "license": "ISC"
